@@ -1,0 +1,9 @@
+{
+  "version": "1.2.0",
+  "file": "releases/auto-threads-1.2.0.bin",
+  "sha256": "e52cc51ae897fbcbf325c70d4fa013f04bd6f0f9d1111ffc6fb8f75055a04433",
+  "size": 383923,
+  "date": "2026-11-19T02:06:36.362Z",
+  "notes": "Keys for friends (one PC per key), a very strict safety check (product posts, info news and tips only), and encrypted updates.",
+  "sig": "6q2Z506hQLhFxKVyQXmpyQZydo0QFGJVzOyecFpdyyCfWPsref34zpWmJJEdx4ldrhkazHOoYFbqod1BM2mTCA=="
+}
