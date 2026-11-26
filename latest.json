@@ -1,9 +1,9 @@
 {
-  "version": "1.3.0",
-  "file": "releases/auto-threads-1.3.0.bin",
-  "sha256": "5329551893d092bd58a68fd3b7f5ea2c97128eb886c02266c6923afbb5e3ded4",
-  "size": 427719,
-  "date": "2026-11-26T01:22:24.380Z",
-  "notes": "Your own earlier posts now go under each post as posts people can tap, added once it is live. Each account likes its own new post and copies its link. Posts that tag an account are skipped.",
-  "sig": "XqGzvTCWM6d4IPlyfmVqu8zDAjy7Y5Xtwz+EywneBak4AdPo+w8Cf/MZny1J4JpATOo9zjqOajIOriFHGLl2BA=="
+  "version": "1.4.0",
+  "file": "releases/auto-threads-1.4.0.bin",
+  "sha256": "1d5072efd4ba395c04b98e5c48ee9c5acb79c1f1e16825ee1baa3ca49be9392b",
+  "size": 443513,
+  "date": "2026-11-26T23:22:45.277Z",
+  "notes": "When someone replies that a post's photo or video is theirs, that post is deleted on every account, comes off the schedule and out of the pool, and that author's posts are never used again.",
+  "sig": "qvqM6UKwwapiKg5QJ9cN5AmBW1MV9OVnBZpqjzM0ZN10gU/APgh2XpqxbGvdluwZWO9q5p4in08cjTteDdM5CA=="
 }
