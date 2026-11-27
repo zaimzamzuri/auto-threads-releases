@@ -1,9 +1,9 @@
 {
-  "version": "1.4.0",
-  "file": "releases/auto-threads-1.4.0.bin",
-  "sha256": "1d5072efd4ba395c04b98e5c48ee9c5acb79c1f1e16825ee1baa3ca49be9392b",
-  "size": 443513,
-  "date": "2026-11-26T23:22:45.277Z",
-  "notes": "When someone replies that a post's photo or video is theirs, that post is deleted on every account, comes off the schedule and out of the pool, and that author's posts are never used again.",
-  "sig": "qvqM6UKwwapiKg5QJ9cN5AmBW1MV9OVnBZpqjzM0ZN10gU/APgh2XpqxbGvdluwZWO9q5p4in08cjTteDdM5CA=="
+  "version": "1.4.1",
+  "file": "releases/auto-threads-1.4.1.bin",
+  "sha256": "3a129635d92db532413bbeb3e85ad08a0b340e3319851f976b31522bd9826525",
+  "size": 442448,
+  "date": "2026-11-27T09:29:44.955Z",
+  "notes": "Posts that people complained about now really come off Threads (the delete step pressed below the window before), and nothing more is liked, copied or quoted under them meanwhile.",
+  "sig": "52rx04Sk2nFVNQhz/FbPn9j32uZaTVbnt3b5P0NuWPDnekK29GmnStFBehW+JOaf+q4TnygyNzxJTiqj4WyiAw=="
 }
