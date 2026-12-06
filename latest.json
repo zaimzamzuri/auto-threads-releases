@@ -1,9 +1,9 @@
 {
-  "version": "1.4.1",
-  "file": "releases/auto-threads-1.4.1.bin",
-  "sha256": "3a129635d92db532413bbeb3e85ad08a0b340e3319851f976b31522bd9826525",
-  "size": 442448,
-  "date": "2026-11-27T09:29:44.955Z",
-  "notes": "Posts that people complained about now really come off Threads (the delete step pressed below the window before), and nothing more is liked, copied or quoted under them meanwhile.",
-  "sig": "52rx04Sk2nFVNQhz/FbPn9j32uZaTVbnt3b5P0NuWPDnekK29GmnStFBehW+JOaf+q4TnygyNzxJTiqj4WyiAw=="
+  "version": "1.5.0",
+  "file": "releases/auto-threads-1.5.0.bin",
+  "sha256": "f4294b8e5b3a5c8ddc7c6e1b9a0e127f5e910dfc977080cc46db7308d4f9f9ea",
+  "size": 466207,
+  "date": "2026-12-06T17:57:30.871Z",
+  "notes": "Facebook Pages as a source: list Facebook Pages (Accounts -> Facebook finder) and every new reel from the last 2 days is taken with its caption and posted to your Threads accounts like any post (fresh caption per account, your first reply), with no language or safety check. On/off switches for the Threads finder and the Facebook finder. Captions also lose the words that pointed at a removed link (like 'Source:'), and a slow Threads upload is given more time before it is marked 'check'.",
+  "sig": "LispegsRtsy0Q8l7d1hVyWqBr5EGXct6Ccg9Jem+u1hD5J5ZBRZUFYHNIFmG8GETZgOGF4hjJDWP/Kkr0ACfDg=="
 }

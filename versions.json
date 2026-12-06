@@ -1,5 +1,11 @@
 [
   {
+    "version": "1.5.0",
+    "date": "2026-12-06T17:57:30.871Z",
+    "notes": "Facebook Pages as a source: list Facebook Pages (Accounts -> Facebook finder) and every new reel from the last 2 days is taken with its caption and posted to your Threads accounts like any post (fresh caption per account, your first reply), with no language or safety check. On/off switches for the Threads finder and the Facebook finder. Captions also lose the words that pointed at a removed link (like 'Source:'), and a slow Threads upload is given more time before it is marked 'check'.",
+    "file": "releases/auto-threads-1.5.0.bin"
+  },
+  {
     "version": "1.4.1",
     "date": "2026-11-27T09:29:44.955Z",
     "notes": "Posts that people complained about now really come off Threads (the delete step pressed below the window before), and nothing more is liked, copied or quoted under them meanwhile.",
