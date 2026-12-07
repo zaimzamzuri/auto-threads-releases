@@ -5,6 +5,7 @@ themselves from here (at every start, and every hour while they run). Every upda
 checked before it is installed. To get Auto Threads, ask its owner.
 
 ## Versions
+- **1.12.0** (7 Dec 2026): Threads' "What happened" box (for example "People under 18 can't see your comment") came up on every page and hid the Like and Share buttons. The robot now closes it with its X and carries on. It never presses "Get support" or "Review your comment". Also new: when something goes wrong, the Activity log keeps the whole page as it was, next to the screenshot. "Whole page" downloads it as one file you open in Chrome.
 - **1.11.0** (7 Dec 2026): New test switch: Accounts → an account's ⋯ → "Post first, add the link later". That account's posts go out without your link. The link reply goes up under each one when it reaches 100 views, or 2 hours after it went live, whichever comes first. Views are read as a logged-out visitor.
 - **1.10.0** (7 Dec 2026): When Threads limits an account's likes ("Try again later", or likes that don't stay), that account pauses its likes, reposts, link copies and follows for 1 hour, then 6, then 24 if it happens again within a week. Posting carries on. You get one alert with Threads' words and a picture of the page, and a line when its likes work again. Every failed like, repost or Copy link now shows Threads' words and a picture in the Activity log.
 - **1.9.1** (7 Dec 2026): Macs: with Start by itself on, Auto Threads now starts properly at sign-in (it couldn't find its library installer there before).
