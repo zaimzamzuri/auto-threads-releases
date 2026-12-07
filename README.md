@@ -5,6 +5,7 @@ themselves from here (at every start, and every hour while they run). Every upda
 checked before it is installed. To get Auto Threads, ask its owner.
 
 ## Versions
+- **1.12.2** (8 Dec 2026): Post first, add the link later: the link reply now goes up at 100 views only (no 2-hour rule). The account's own like and Copy link happen at the usual time; only its quoted earlier posts wait for the link reply.
 - **1.12.1** (8 Dec 2026): Threads' "What happened" box is closed for real now. Its X turned out to be drawn differently from what 1.11.1 looked for, so the box stayed open and threads 3 still couldn't like. If the X ever can't be found, nothing in the box is pressed and the Activity log says so once a day.
 - **1.12.0** (7 Dec 2026): Threads' "What happened" box (for example "People under 18 can't see your comment") came up on every page and hid the Like and Share buttons. The robot now closes it with its X and carries on. It never presses "Get support" or "Review your comment". Also new: when something goes wrong, the Activity log keeps the whole page as it was, next to the screenshot. "Whole page" downloads it as one file you open in Chrome.
 - **1.11.0** (7 Dec 2026): New test switch: Accounts → an account's ⋯ → "Post first, add the link later". That account's posts go out without your link. The link reply goes up under each one when it reaches 100 views, or 2 hours after it went live, whichever comes first. Views are read as a logged-out visitor.

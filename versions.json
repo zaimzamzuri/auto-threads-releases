@@ -1,5 +1,11 @@
 [
   {
+    "version": "1.12.2",
+    "date": "2026-12-07T23:36:50.314Z",
+    "notes": "Post first, add the link later: the link reply now goes up at 100 views only (no 2-hour rule). The account's own like and Copy link happen at the usual time; only its quoted earlier posts wait for the link reply.",
+    "file": "releases/auto-threads-1.12.2.bin"
+  },
+  {
     "version": "1.12.1",
     "date": "2026-12-07T16:37:23.528Z",
     "notes": "Threads' \"What happened\" box is closed for real now. Its X turned out to be drawn differently from what 1.11.1 looked for, so the box stayed open and threads 3 still couldn't like. If the X ever can't be found, nothing in the box is pressed and the Activity log says so once a day.",
