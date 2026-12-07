@@ -1,9 +1,9 @@
 {
-  "version": "1.8.0",
-  "file": "releases/auto-threads-1.8.0.bin",
-  "sha256": "4f432f04a9640fa86cbdf8ef3354b2a0a737aa08d16078e09c0915a3389116ed",
-  "size": 488259,
-  "date": "2026-12-07T06:16:54.902Z",
-  "notes": "A long video Threads won't take (it says \"Something went wrong\" and keeps it as a draft) is now tried once, then set aside: the draft is deleted, the post goes to Found posts → Rejected with the reason, and the robot carries on. A long video (over 1 minute or 15 MB) failing never makes the robot pause itself.",
-  "sig": "8N+o7UhW2GJijXGDyMAUW+TNkV9GfzGxxZabq21lM2eWt/9z09iMiicRHus9CHuFYA/7HhbYzM7TUUK7/3bZAw=="
+  "version": "1.9.0",
+  "file": "releases/auto-threads-1.9.0.bin",
+  "sha256": "7acffc0ab856349feb1f16f753f126ef664acc80739598e16d4c1e7bcddb176f",
+  "size": 492941,
+  "date": "2026-12-07T06:45:24.084Z",
+  "notes": "New Replies page in the menu: the replies under each posting account's posts, one tab per account, without opening Threads. Each shows who wrote it, what they said, which of your posts it answers, and an Open on Threads button. New ones since you last looked are marked, angry ones too. Read every 30 minutes while the robot runs, or press Look now.",
+  "sig": "alA8PTcmowGrUxx08UurnrzQPYmLNFXgDwKp6EEhIiSZbxDh05zc7EWpGwJIG24dEfRiMVfMwJkm2LzumTrFBQ=="
 }

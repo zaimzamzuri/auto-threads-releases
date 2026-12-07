@@ -5,6 +5,7 @@ themselves from here (at every start, and every hour while they run). Every upda
 checked before it is installed. To get Auto Threads, ask its owner.
 
 ## Versions
+- **1.9.0** (7 Dec 2026): New Replies page in the menu: the replies under each posting account's posts, one tab per account, without opening Threads. Each shows who wrote it, what they said, which of your posts it answers, and an Open on Threads button. New ones since you last looked are marked, angry ones too. Read every 30 minutes while the robot runs, or press Look now.
 - **1.8.0** (7 Dec 2026): A long video Threads won't take (it says "Something went wrong" and keeps it as a draft) is now tried once, then set aside: the draft is deleted, the post goes to Found posts → Rejected with the reason, and the robot carries on. A long video (over 1 minute or 15 MB) failing never makes the robot pause itself.
 - **1.7.0** (7 Dec 2026): New Threads accounts warm up for 7 days: no posts for 2 days (only scrolling, liking and following accounts from its own feed), then a few posts a day, your link from day 5, your normal pace from day 8. Taking a bad caption out of Threads' scheduled list now works with Threads' real Delete (no confirm box).
 - **1.6.0** (7 Dec 2026): The robot checks posts marked 'check' on Threads by itself; captions in Threads' scheduler with a stranger's link or 'Vtt' are taken out, cleaned and scheduled again; 'Vtt' removed, credit lines kept; reels with no caption get a short line
