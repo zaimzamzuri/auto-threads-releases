@@ -1,9 +1,9 @@
 {
-  "version": "1.10.0",
-  "file": "releases/auto-threads-1.10.0.bin",
-  "sha256": "d0e56cd1d6d161f6e494d9b4c5f3967651653111a4e7da5c28cac438cfccc2eb",
-  "size": 500444,
-  "date": "2026-12-07T10:45:08.615Z",
-  "notes": "When Threads limits an account's likes (\"Try again later\", or likes that don't stay), that account pauses its likes, reposts, link copies and follows for 1 hour, then 6, then 24 if it happens again within a week. Posting carries on. You get one alert with Threads' words and a picture of the page, and a line when its likes work again. Every failed like, repost or Copy link now shows Threads' words and a picture in the Activity log.",
-  "sig": "CHuOJHvKDWZweBo/4a0qIgtTO01WtQQ2EI12mP7BBuD1xjF6TQD1uQvxMGg6Yeg9KsDWL0qgGGVXzz0Gunp5CA=="
+  "version": "1.11.0",
+  "file": "releases/auto-threads-1.11.0.bin",
+  "sha256": "5432c06aea59514dd17984b198a584fc829beec1715fdfb3b3cca9b8060ae5e8",
+  "size": 506513,
+  "date": "2026-12-07T12:12:17.701Z",
+  "notes": "New test switch: Accounts → an account's ⋯ → \"Post first, add the link later\". That account's posts go out without your link. The link reply goes up under each one when it reaches 100 views, or 2 hours after it went live, whichever comes first. Views are read as a logged-out visitor.",
+  "sig": "HseTe6t6sUgnCeXRnakK2/Y9C/x0xvb1odAK/JKS44qkpl1MTzQfvYfeoL7dWd8ZJJkCV11QUHPT9vsUqqxzDA=="
 }
