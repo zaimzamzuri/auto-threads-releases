@@ -5,6 +5,7 @@ themselves from here (at every start, and every hour while they run). Every upda
 checked before it is installed. To get Auto Threads, ask its owner.
 
 ## Versions
+- **1.6.0** (7 Dec 2026): The robot checks posts marked 'check' on Threads by itself; captions in Threads' scheduler with a stranger's link or 'Vtt' are taken out, cleaned and scheduled again; 'Vtt' removed, credit lines kept; reels with no caption get a short line
 - **1.5.0** (7 Dec 2026): Facebook Pages as a source: list Facebook Pages (Accounts -> Facebook finder) and every new reel from the last 2 days is taken with its caption and posted to your Threads accounts like any post (fresh caption per account, your first reply), with no language or safety check. On/off switches for the Threads finder and the Facebook finder. Captions also lose the words that pointed at a removed link (like 'Source:'), and a slow Threads upload is given more time before it is marked 'check'.
 - **1.4.1** (27 Nov 2026): Posts that people complained about now really come off Threads (the delete step pressed below the window before), and nothing more is liked, copied or quoted under them meanwhile.
 - **1.4.0** (27 Nov 2026): When someone replies that a post's photo or video is theirs, that post is deleted on every account, comes off the schedule and out of the pool, and that author's posts are never used again.
