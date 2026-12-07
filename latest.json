@@ -1,9 +1,9 @@
 {
-  "version": "1.9.1",
-  "file": "releases/auto-threads-1.9.1.bin",
-  "sha256": "23bfc23f74d33e6ab9195fd04f0c51b23c69ba09445caf5a67635e1aaca7a436",
-  "size": 493693,
-  "date": "2026-12-07T08:02:59.657Z",
-  "notes": "Macs: with Start by itself on, Auto Threads now starts properly at sign-in (it couldn't find its library installer there before).",
-  "sig": "Vi4vg/drcFX4VKSIJ5X/Mj/Rjzv/ERcniZ+vYemT51c6+puM8XYZAAoNZ/C1Lf7lZIDkNHOfQRV9o+d4MJ5+Dg=="
+  "version": "1.10.0",
+  "file": "releases/auto-threads-1.10.0.bin",
+  "sha256": "d0e56cd1d6d161f6e494d9b4c5f3967651653111a4e7da5c28cac438cfccc2eb",
+  "size": 500444,
+  "date": "2026-12-07T10:45:08.615Z",
+  "notes": "When Threads limits an account's likes (\"Try again later\", or likes that don't stay), that account pauses its likes, reposts, link copies and follows for 1 hour, then 6, then 24 if it happens again within a week. Posting carries on. You get one alert with Threads' words and a picture of the page, and a line when its likes work again. Every failed like, repost or Copy link now shows Threads' words and a picture in the Activity log.",
+  "sig": "CHuOJHvKDWZweBo/4a0qIgtTO01WtQQ2EI12mP7BBuD1xjF6TQD1uQvxMGg6Yeg9KsDWL0qgGGVXzz0Gunp5CA=="
 }
