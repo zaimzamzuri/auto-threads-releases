@@ -1,9 +1,9 @@
 {
-  "version": "1.6.0",
-  "file": "releases/auto-threads-1.6.0.bin",
-  "sha256": "e6915f8f16037f04781f07b432f297187b9679241616e30eb7419f682eaeda25",
-  "size": 474889,
-  "date": "2026-12-07T00:29:05.454Z",
-  "notes": "The robot checks posts marked 'check' on Threads by itself; captions in Threads' scheduler with a stranger's link or 'Vtt' are taken out, cleaned and scheduled again; 'Vtt' removed, credit lines kept; reels with no caption get a short line",
-  "sig": "MP7up3jyfCmjSuZ00mnuVK5Ri+s+NOmTvTaQJ5g99IQmy+fl6jaZWdUTgBF5HtLbcMPi8g8NEisoEDyzJFKQBQ=="
+  "version": "1.7.0",
+  "file": "releases/auto-threads-1.7.0.bin",
+  "sha256": "b52d7965f772afaf9bf09c1bc2ad2b13548986794cc87c3d5ed38f571be6a645",
+  "size": 479698,
+  "date": "2026-12-07T01:23:03.550Z",
+  "notes": "New Threads accounts warm up for 7 days: no posts for 2 days (only scrolling, liking and following accounts from its own feed), then a few posts a day, your link from day 5, your normal pace from day 8. Taking a bad caption out of Threads' scheduled list now works with Threads' real Delete (no confirm box).",
+  "sig": "458rC91jxfBWIBImuMpiZ2gEMRscMzjbqWwOufvn8gi4M3WCMURkhAJvdCAhSK/kAd6SCX6S/6olRPvaykoXBA=="
 }
