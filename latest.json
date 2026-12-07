@@ -1,9 +1,9 @@
 {
-  "version": "1.9.0",
-  "file": "releases/auto-threads-1.9.0.bin",
-  "sha256": "7acffc0ab856349feb1f16f753f126ef664acc80739598e16d4c1e7bcddb176f",
-  "size": 492941,
-  "date": "2026-12-07T06:45:24.084Z",
-  "notes": "New Replies page in the menu: the replies under each posting account's posts, one tab per account, without opening Threads. Each shows who wrote it, what they said, which of your posts it answers, and an Open on Threads button. New ones since you last looked are marked, angry ones too. Read every 30 minutes while the robot runs, or press Look now.",
-  "sig": "alA8PTcmowGrUxx08UurnrzQPYmLNFXgDwKp6EEhIiSZbxDh05zc7EWpGwJIG24dEfRiMVfMwJkm2LzumTrFBQ=="
+  "version": "1.9.1",
+  "file": "releases/auto-threads-1.9.1.bin",
+  "sha256": "23bfc23f74d33e6ab9195fd04f0c51b23c69ba09445caf5a67635e1aaca7a436",
+  "size": 493693,
+  "date": "2026-12-07T08:02:59.657Z",
+  "notes": "Macs: with Start by itself on, Auto Threads now starts properly at sign-in (it couldn't find its library installer there before).",
+  "sig": "Vi4vg/drcFX4VKSIJ5X/Mj/Rjzv/ERcniZ+vYemT51c6+puM8XYZAAoNZ/C1Lf7lZIDkNHOfQRV9o+d4MJ5+Dg=="
 }
