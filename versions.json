@@ -1,5 +1,11 @@
 [
   {
+    "version": "1.12.1",
+    "date": "2026-12-07T16:37:23.528Z",
+    "notes": "Threads' \"What happened\" box is closed for real now. Its X turned out to be drawn differently from what 1.11.1 looked for, so the box stayed open and threads 3 still couldn't like. If the X ever can't be found, nothing in the box is pressed and the Activity log says so once a day.",
+    "file": "releases/auto-threads-1.12.1.bin"
+  },
+  {
     "version": "1.12.0",
     "date": "2026-12-07T14:05:32.241Z",
     "notes": "Threads' \"What happened\" box (for example \"People under 18 can't see your comment\") came up on every page and hid the Like and Share buttons. The robot now closes it with its X and carries on. It never presses \"Get support\" or \"Review your comment\". Also new: when something goes wrong, the Activity log keeps the whole page as it was, next to the screenshot. \"Whole page\" downloads it as one file you open in Chrome.",
