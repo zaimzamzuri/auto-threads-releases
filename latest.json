@@ -1,9 +1,9 @@
 {
-  "version": "1.12.2",
-  "file": "releases/auto-threads-1.12.2.bin",
-  "sha256": "251fe467120fb1e9fd0f6654047479efe446990361847396268c468a8e5bb3e2",
-  "size": 513633,
-  "date": "2026-12-07T23:36:50.314Z",
-  "notes": "Post first, add the link later: the link reply now goes up at 100 views only (no 2-hour rule). The account's own like and Copy link happen at the usual time; only its quoted earlier posts wait for the link reply.",
-  "sig": "QG33yQx1il/+I27wY5wA5cZmF3P31Ky88NeYE4c3fEbyHfBYH8mxZqLdNWi6hSFR7+zj/LJHEPMDvvRpve3UCQ=="
+  "version": "1.13.0",
+  "file": "releases/auto-threads-1.13.0.bin",
+  "sha256": "10fd60c9a11702ca580bacf9f0436085a7fa0bf50b0c3e387fab6a2d99f25aba",
+  "size": 513081,
+  "date": "2026-12-08T13:17:27.982Z",
+  "notes": "Each posting account can have its own link: Accounts → the account's ⋯ → Its own link. Empty = your link from Settings, as before. Its posts not on Threads yet switch to it straight away.",
+  "sig": "V17JAoDdO8yn/jA7izNOa9MDR8C1hFZZP8i+xc245vuSocgSQBemMZZNE5rx32e9NUfn0nCn/cOZrQkiDL2MCw=="
 }
