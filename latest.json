@@ -1,9 +1,9 @@
 {
-  "version": "1.13.0",
-  "file": "releases/auto-threads-1.13.0.bin",
-  "sha256": "10fd60c9a11702ca580bacf9f0436085a7fa0bf50b0c3e387fab6a2d99f25aba",
-  "size": 513081,
-  "date": "2026-12-08T13:17:27.982Z",
-  "notes": "Each posting account can have its own link: Accounts → the account's ⋯ → Its own link. Empty = your link from Settings, as before. Its posts not on Threads yet switch to it straight away.",
-  "sig": "V17JAoDdO8yn/jA7izNOa9MDR8C1hFZZP8i+xc245vuSocgSQBemMZZNE5rx32e9NUfn0nCn/cOZrQkiDL2MCw=="
+  "version": "1.13.1",
+  "file": "releases/auto-threads-1.13.1.bin",
+  "sha256": "99eca6d4fa3a96c7274313049e0f6b6971740cdda83387721a18a02cd05297db",
+  "size": 512525,
+  "date": "2026-12-08T13:55:36.035Z",
+  "notes": "The account's \"Its own link\" box no longer shows your link as its placeholder.",
+  "sig": "Sz5nSETOynU4+zhnF1CrmxwV08+ZsEdncxp+7PeGjEpU8L52iF5zJdMJ4kPCZlZjyV3M+vx2UIl7M30GHIcSAA=="
 }

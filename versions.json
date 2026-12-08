@@ -1,5 +1,11 @@
 [
   {
+    "version": "1.13.1",
+    "date": "2026-12-08T13:55:36.035Z",
+    "notes": "The account's \"Its own link\" box no longer shows your link as its placeholder.",
+    "file": "releases/auto-threads-1.13.1.bin"
+  },
+  {
     "version": "1.13.0",
     "date": "2026-12-08T13:17:27.982Z",
     "notes": "Each posting account can have its own link: Accounts → the account's ⋯ → Its own link. Empty = your link from Settings, as before. Its posts not on Threads yet switch to it straight away.",
