@@ -1,5 +1,11 @@
 [
   {
+    "version": "1.15.2",
+    "date": "2026-12-09T09:52:40.269Z",
+    "notes": "The same video from different Facebook sources is now recognised even when their bait links are spelled differently, so an account never posts it twice.",
+    "file": "releases/auto-threads-1.15.2.bin"
+  },
+  {
     "version": "1.15.1",
     "date": "2026-12-09T07:57:37.888Z",
     "notes": "Open window and Log in only show on the computer the robot runs on (the window opens on that screen). From another device, the Accounts page says to log in there.",
