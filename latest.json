@@ -1,9 +1,9 @@
 {
-  "version": "1.14.0",
-  "file": "releases/auto-threads-1.14.0.bin",
-  "sha256": "337f93bbf8ad7eaf7382f3802d05f8ea637b8fb667bb7eeca250dac987365731",
-  "size": 514262,
-  "date": "2026-12-09T03:19:57.389Z",
-  "notes": "Facebook finder: a group member's video posts can be watched too — paste facebook.com/groups/…/user/… under Accounts → Facebook finder. Only their videos are taken, named after the member.",
-  "sig": "YeOJr/sef4Z2S/5fMLuGzHrspAUFlE6F/48x24e/MmqsfyOF9VyP7YhUxdoZk6D1hDKlp10X8bZAutBzPam7Cw=="
+  "version": "1.15.0",
+  "file": "releases/auto-threads-1.15.0.bin",
+  "sha256": "ce495fe02856bc3ca2dc3d2df7514de76613ef349e4501d33afcf4a6cfb6f0ea",
+  "size": 516253,
+  "date": "2026-12-09T07:17:03.561Z",
+  "notes": "A super slow warm-up (14 days) beside the 7-day one — Accounts → ⋯ → Warm up. New posting paces: every 2, 3 or 4 hours.",
+  "sig": "zCA55wVQS7k5t/qCWw2lthtjAFwYQAvOGdgw+a3zBtDE2IEs+apBLiyrZ71i/3h4gf0bQ+oT+r7TB9fpyjlDDg=="
 }

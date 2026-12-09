@@ -1,5 +1,11 @@
 [
   {
+    "version": "1.15.0",
+    "date": "2026-12-09T07:17:03.561Z",
+    "notes": "A super slow warm-up (14 days) beside the 7-day one — Accounts → ⋯ → Warm up. New posting paces: every 2, 3 or 4 hours.",
+    "file": "releases/auto-threads-1.15.0.bin"
+  },
+  {
     "version": "1.14.0",
     "date": "2026-12-09T03:19:57.389Z",
     "notes": "Facebook finder: a group member's video posts can be watched too — paste facebook.com/groups/…/user/… under Accounts → Facebook finder. Only their videos are taken, named after the member.",
