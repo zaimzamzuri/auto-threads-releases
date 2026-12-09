@@ -1,9 +1,9 @@
 {
-  "version": "1.15.0",
-  "file": "releases/auto-threads-1.15.0.bin",
-  "sha256": "ce495fe02856bc3ca2dc3d2df7514de76613ef349e4501d33afcf4a6cfb6f0ea",
-  "size": 516253,
-  "date": "2026-12-09T07:17:03.561Z",
-  "notes": "A super slow warm-up (14 days) beside the 7-day one — Accounts → ⋯ → Warm up. New posting paces: every 2, 3 or 4 hours.",
-  "sig": "zCA55wVQS7k5t/qCWw2lthtjAFwYQAvOGdgw+a3zBtDE2IEs+apBLiyrZ71i/3h4gf0bQ+oT+r7TB9fpyjlDDg=="
+  "version": "1.15.1",
+  "file": "releases/auto-threads-1.15.1.bin",
+  "sha256": "91c7c0fa14e3d02e3498f83030b14a34fbb82e387ac2ff175203c35f1aa554d5",
+  "size": 517482,
+  "date": "2026-12-09T07:57:37.888Z",
+  "notes": "Open window and Log in only show on the computer the robot runs on (the window opens on that screen). From another device, the Accounts page says to log in there.",
+  "sig": "DlgYf7Bw3TbZm5A8UR/B3Nc9dVu4CdCrXC/ayjj20Vk4ZIBstbP2s5RlDhXfhsZhI/Lqb9SEwoNz9AAwJilXCw=="
 }

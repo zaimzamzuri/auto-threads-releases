@@ -5,6 +5,7 @@ themselves from here (at every start, and every hour while they run). Every upda
 checked before it is installed. To get Auto Threads, ask its owner.
 
 ## Versions
+- **1.15.1** (9 Dec 2026): Open window and Log in only show on the computer the robot runs on (the window opens on that screen). From another device, the Accounts page says to log in there.
 - **1.15.0** (9 Dec 2026): A super slow warm-up (14 days) beside the 7-day one — Accounts → ⋯ → Warm up. New posting paces: every 2, 3 or 4 hours.
 - **1.14.0** (9 Dec 2026): Facebook finder: a group member's video posts can be watched too — paste facebook.com/groups/…/user/… under Accounts → Facebook finder. Only their videos are taken, named after the member.
 - **1.13.1** (8 Dec 2026): The account's "Its own link" box no longer shows your link as its placeholder.

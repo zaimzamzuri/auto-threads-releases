@@ -1,5 +1,11 @@
 [
   {
+    "version": "1.15.1",
+    "date": "2026-12-09T07:57:37.888Z",
+    "notes": "Open window and Log in only show on the computer the robot runs on (the window opens on that screen). From another device, the Accounts page says to log in there.",
+    "file": "releases/auto-threads-1.15.1.bin"
+  },
+  {
     "version": "1.15.0",
     "date": "2026-12-09T07:17:03.561Z",
     "notes": "A super slow warm-up (14 days) beside the 7-day one — Accounts → ⋯ → Warm up. New posting paces: every 2, 3 or 4 hours.",
