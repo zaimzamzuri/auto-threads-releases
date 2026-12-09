@@ -1,9 +1,9 @@
 {
-  "version": "1.13.1",
-  "file": "releases/auto-threads-1.13.1.bin",
-  "sha256": "99eca6d4fa3a96c7274313049e0f6b6971740cdda83387721a18a02cd05297db",
-  "size": 512525,
-  "date": "2026-12-08T13:55:36.035Z",
-  "notes": "The account's \"Its own link\" box no longer shows your link as its placeholder.",
-  "sig": "Sz5nSETOynU4+zhnF1CrmxwV08+ZsEdncxp+7PeGjEpU8L52iF5zJdMJ4kPCZlZjyV3M+vx2UIl7M30GHIcSAA=="
+  "version": "1.14.0",
+  "file": "releases/auto-threads-1.14.0.bin",
+  "sha256": "337f93bbf8ad7eaf7382f3802d05f8ea637b8fb667bb7eeca250dac987365731",
+  "size": 514262,
+  "date": "2026-12-09T03:19:57.389Z",
+  "notes": "Facebook finder: a group member's video posts can be watched too — paste facebook.com/groups/…/user/… under Accounts → Facebook finder. Only their videos are taken, named after the member.",
+  "sig": "YeOJr/sef4Z2S/5fMLuGzHrspAUFlE6F/48x24e/MmqsfyOF9VyP7YhUxdoZk6D1hDKlp10X8bZAutBzPam7Cw=="
 }

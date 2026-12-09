@@ -5,6 +5,7 @@ themselves from here (at every start, and every hour while they run). Every upda
 checked before it is installed. To get Auto Threads, ask its owner.
 
 ## Versions
+- **1.14.0** (9 Dec 2026): Facebook finder: a group member's video posts can be watched too — paste facebook.com/groups/…/user/… under Accounts → Facebook finder. Only their videos are taken, named after the member.
 - **1.13.1** (8 Dec 2026): The account's "Its own link" box no longer shows your link as its placeholder.
 - **1.13.0** (8 Dec 2026): Each posting account can have its own link: Accounts → the account's ⋯ → Its own link. Empty = your link from Settings, as before. Its posts not on Threads yet switch to it straight away.
 - **1.12.2** (8 Dec 2026): Post first, add the link later: the link reply now goes up at 100 views only (no 2-hour rule). The account's own like and Copy link happen at the usual time; only its quoted earlier posts wait for the link reply.

@@ -1,5 +1,11 @@
 [
   {
+    "version": "1.14.0",
+    "date": "2026-12-09T03:19:57.389Z",
+    "notes": "Facebook finder: a group member's video posts can be watched too — paste facebook.com/groups/…/user/… under Accounts → Facebook finder. Only their videos are taken, named after the member.",
+    "file": "releases/auto-threads-1.14.0.bin"
+  },
+  {
     "version": "1.13.1",
     "date": "2026-12-08T13:55:36.035Z",
     "notes": "The account's \"Its own link\" box no longer shows your link as its placeholder.",
