@@ -5,6 +5,7 @@ themselves from here (at every start, and every hour while they run). Every upda
 checked before it is installed. To get Auto Threads, ask its owner.
 
 ## Versions
+- **1.15.3** (14 Dec 2026): Warming up: each account posts at its own random time of day, spread over your posting hours and away from your other accounts' posts — no more everyone at midnight, and never 2 posts on a 1-post day
 - **1.15.2** (9 Dec 2026): The same video from different Facebook sources is now recognised even when their bait links are spelled differently, so an account never posts it twice.
 - **1.15.1** (9 Dec 2026): Open window and Log in only show on the computer the robot runs on (the window opens on that screen). From another device, the Accounts page says to log in there.
 - **1.15.0** (9 Dec 2026): A super slow warm-up (14 days) beside the 7-day one — Accounts → ⋯ → Warm up. New posting paces: every 2, 3 or 4 hours.

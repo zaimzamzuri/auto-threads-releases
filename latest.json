@@ -1,9 +1,9 @@
 {
-  "version": "1.15.2",
-  "file": "releases/auto-threads-1.15.2.bin",
-  "sha256": "a4d7e75b62af9b6bf1b0eeda1080a6c77b7259aa09c410131075d6a0d6100dbd",
-  "size": 516682,
-  "date": "2026-12-09T09:52:40.269Z",
-  "notes": "The same video from different Facebook sources is now recognised even when their bait links are spelled differently, so an account never posts it twice.",
-  "sig": "cZk3nJCQ8yF4e7BUy/aguLi7DjQ4HFcqLbGCPCvVfjp24ZHtRYZqBW6mp2VKiHS2JlAqY0LF/bvWOUppqE7OBw=="
+  "version": "1.15.3",
+  "file": "releases/auto-threads-1.15.3.bin",
+  "sha256": "43a1ad0b0b6327883d6874a8b200231a1cb75d7c71b354f28568b194a6ae3560",
+  "size": 518126,
+  "date": "2026-12-14T08:57:55.827Z",
+  "notes": "Warming up: each account posts at its own random time of day, spread over your posting hours and away from your other accounts' posts — no more everyone at midnight, and never 2 posts on a 1-post day",
+  "sig": "9Phxkbo3WBk6vJ/4lUHYd6yv6znzOHThAZXqHxGZHZnvD9rJTElIt6s4SDNzbz/lno1QwS0MPUaYvgkIi2vbDg=="
 }

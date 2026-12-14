@@ -1,5 +1,11 @@
 [
   {
+    "version": "1.15.3",
+    "date": "2026-12-14T08:57:55.827Z",
+    "notes": "Warming up: each account posts at its own random time of day, spread over your posting hours and away from your other accounts' posts — no more everyone at midnight, and never 2 posts on a 1-post day",
+    "file": "releases/auto-threads-1.15.3.bin"
+  },
+  {
     "version": "1.15.2",
     "date": "2026-12-09T09:52:40.269Z",
     "notes": "The same video from different Facebook sources is now recognised even when their bait links are spelled differently, so an account never posts it twice.",
